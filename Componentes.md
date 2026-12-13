@@ -77,5 +77,10 @@ El control de versiones se realiza mediante Git
 y el repositorio remoto se encuentra alojado en GitHub.
 
 
+## Próximas mejoras.
+1. Añadir información sobre los tipos de disipación.
+2. Añadir las distintas categorías de fuentes de alimentación.
+3. Periféricos de utilidad.
+
 
 
