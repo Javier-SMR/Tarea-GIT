@@ -40,6 +40,10 @@ Generalmente suelen ser las partes más caras del montaje de un equipo.
 Se trata de un componente esencial de un ordenador. Almacenan temporalmente los datos y programas que la CPU está utilizando en ese momento, proporcionando un acceso inmediato a ellos.
 Cuanta más memoria tenga el equipo, más aplicaciones y procesos simultaneos se podrán mantener sin ralentizar el equipo.
 
+En los últimos meses, el precio de la memoria RAM se ha disparado debido a la creciente demanda de dicha memoria para los centros de datos usados por los servidores de IA, haciendo que dupliquen, tripliquen o hasta cuadripliquen su precio con respecto a años anteriores.
+También algunas empresas han cesado la distribución de sus chips a particulares para vendeselos solamente a los centro de datos, haciendo que la oferta de las memorias que quedan para el usuario baje significativamente.
+Se espera que en el próximo año, el mercado se estabilice un poco, aunque es una previsión bastante optimista.
+
 ![](https://thumb.pccomponentes.com/w-530-530/articles/1089/10899380/1204-memoria-ram-kingston-64gb-ddr5-6000mt-s-fury-beast-rgb-2-x-32gb.jpg)
 >  Sam Altman, CEO de OpenAI: "Es bastante terrible que la gente tenga memoria RAM en su PC utilizándose sólo el 5 % del tiempo"
 
