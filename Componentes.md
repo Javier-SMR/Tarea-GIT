@@ -69,7 +69,12 @@ Actualmente existen tres tipos de discos duros con diferentes cualidades.
 
 *Es importante comprobar la compatibilidad entre componentes. En la página web de  [Pc Componentes](https://wwww.pccomponentes.com) tienen una función para comprobarlo a la hora de la compra.
 
+## Información del proyecto
 
+Esta documentación se ha elaborado utilizando Markdown
+
+El control de versiones se realiza mediante Git
+y el repositorio remoto se encuentra alojado en GitHub.
 
 
 
