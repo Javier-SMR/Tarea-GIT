@@ -13,6 +13,9 @@
 
 ## Caja o Torre.
 Es la parte más visible del equipo. Se engarga de albergar los componentes y protegerlos de agentes físicos externos.
+A la hora de escoger la caja del equipo, combiene comprobar que tiene espacio suficiente para el uso que se le va a dar. Un ordenador que se empleará principalmente para ofimática,
+navegación en internet y tareas muy ligeras, puede ir montado dentro de una caja pequeña que nos ocupe poco espacio, sin embargo, si vamos a utilizar dicho equipo para tareas pesadas
+como la edición de vídeos, juegos o trabajos de modelado y renderización 3D, combiene escoger una donde nos quepa holgadamente la GPU y un buen sistema de ventilación.
 
 ![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSW6Dj4OARmL8n9BjANY8DVdPzgy0AAJftN_Z-p4HY9G6VHxKu2O94ZdDBeUvtBWV2-57z88InlC5CLhQ2_5652C6dud4nn-IWClkBOIn054S4Or047Ob3S)
 
