@@ -19,7 +19,7 @@ Es la parte más visible del equipo. Se engarga de albergar los componentes y pr
 
 ## Placa Base.
 Se trata de la tarjeta de circuito impreso principal de una computadora. Interconecta todas las piezas físicas del ordenador para que puedan comunicarse y alimentarse. Es básicamente el esqueleto del equipo.
-
+*Es importante fijarse en que el socket del procesador coincida con el de la placa base.
 ![](https://img.pccomponentes.com/pcblog/1736809200000/que-es-una-placa-base-tipos-instalar-2.jpg)
 
 ## CPU o Procesador.
